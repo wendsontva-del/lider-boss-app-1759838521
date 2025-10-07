@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Líder Boss</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>Líder Boss</h1>
+            <p>Sistema de Abordagem Profissional</p>
+            <form>
+                <div class="form-group">
+                    <label for="primeiro-nome">Primeiro Nome</label>
+                    <input type="text" id="primeiro-nome" name="primeiro-nome" required>
+                </div>
+                <div class="form-group">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha" name="senha" required>
+                </div>
+                <div class="form-group">
+                    <label for="segmento">Segmento de Atuação</label>
+                    <select id="segmento" name="segmento" required>
+                        <option value="">Selecione seu segmento</option>
+                        <option value="vendas">Vendas</option>
+                        <option value="marketing">Marketing</option>
+                        <option value="tecnologia">Tecnologia</option>
+                        <option value="outros">Outros</option>
+                    </select>
+                </div>
+                <button type="submit">Entrar no Sistema</button>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
